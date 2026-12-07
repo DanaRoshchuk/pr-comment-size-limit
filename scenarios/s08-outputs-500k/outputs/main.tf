@@ -6,7 +6,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
   value = local.stage == "base" ? ["base"] : [for i in range(60) : format("%01000d", i)]
 }
 
