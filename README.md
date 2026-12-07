@@ -48,7 +48,7 @@ Azure DevOps 150,000 characters. On master, anything over 150,000 characters los
 | 1 | GitHub | `s01-mixed-groups` | `big`: `scenarios/shared/big` | `big` applied from `main` | 5 rows per group, "… N more to create/update/delete", shortened warning, "Open the run for the full plan" |
 | 2 | GitHub | `s02-destructive` | `big` | `big` applied from `main` | "Destructive changes: 40 to delete, 40 to replace", 5 of each, "… 35 more", "Open the run for the full list" |
 | 3 | any | `s03-sensitive` | `sensitive`: `scenarios/s03-sensitive/sensitive` | `account_id` variable, applied from `main` | "(sensitive value)" names, "(known after apply)" id, no `qa-41352-secret` anywhere in the comment |
-| 4 | GitHub | `s04-errors` | `big`; `errors`: `scenarios/s04-errors/errors` | `big` applied from `main` | `errors` ⛔ Failed, 5 error lines and "… N more lines" |
+| 4 | GitHub | `s04-errors` | `big`; `errors`: `scenarios/s04-errors/errors` | `big` applied from `main` | `errors` ⛔ Failed, 5 of 20 "Could not find role" lines and "… 15 more lines" |
 | 5 | | none | | | AI text that ends in a list-item code block: no fixture, needs a component test |
 | 6 | GitHub Enterprise (also github.com) | `s06-outputs-250k` | `outputs`: `scenarios/s06-outputs-250k/outputs` | repo copy on GHES | posted in full with details, no 422 |
 | 7 | Azure DevOps | `s06-outputs-250k` | `outputs`: same folder | repo copy on Azure DevOps | Outputs block holds only "+ … 5 more to create", table and statuses intact |
