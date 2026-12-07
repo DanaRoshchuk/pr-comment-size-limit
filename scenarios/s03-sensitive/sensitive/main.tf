@@ -24,7 +24,7 @@ variable "tag_prefix" {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
 }
 
 resource "scalr_tag" "sensitive" {
