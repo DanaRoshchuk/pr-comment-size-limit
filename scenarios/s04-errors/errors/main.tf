@@ -5,7 +5,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
 }
 
 resource "terraform_data" "planned_failure" {
