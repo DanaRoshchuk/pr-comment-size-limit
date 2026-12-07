@@ -5,7 +5,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
 
   creates = 3
 }
