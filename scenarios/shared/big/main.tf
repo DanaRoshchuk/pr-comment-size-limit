@@ -11,7 +11,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "destructive"
 
   kept_count    = { base = 2000, pr = 2500, destructive = 2500 }[local.stage]
   deleted_count = { base = 1000, pr = 500, destructive = 960 }[local.stage]
