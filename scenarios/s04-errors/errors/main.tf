@@ -14,7 +14,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
 }
 
 data "scalr_role" "missing" {
