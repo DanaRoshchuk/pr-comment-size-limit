@@ -18,3 +18,5 @@ resource "terraform_data" "planned_failure" {
     }
   }
 }
+
+# Touched by the s09 PR to trigger this workspace for the "…and N more workspaces" check.
