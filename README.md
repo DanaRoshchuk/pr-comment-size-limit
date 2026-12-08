@@ -58,6 +58,7 @@ Azure DevOps 150,000 characters. On master, anything over 150,000 characters los
 | 9 | GitHub | `s09-mixed-sizes` | `big`; `small-8`, `small-3`: `scenarios/s09-mixed-sizes/*` | `big` applied from `main` | `big` and `small-8` cut to 5 rows with their own links; `small-3` complete, no link |
 | 10 | GitHub | `s10-huge` | `huge`: `scenarios/s10-huge/huge` | | 5 rows, "… 4995 more to create", ➕ 5000, posted within the usual update minute |
 | 11 | GitHub | `s11-cyrillic` | `cyrillic`: `scenarios/s11-cyrillic/cyrillic` | | cut by bytes and accepted, no "maximum is 65536 characters" rejection |
+| 12 | GitHub | `s12-ai-error` | `ai-error`: `scenarios/s12-ai-error/ai-error` | AI assistant on; a stored AI error explanation; `/scalr ai-explain` on the PR | short text left inside a list-item code block: closed with the list item's indentation; text over the limit: 2 lines, the block closed, "… N more lines", 1 of 3 error lines |
 
 ## Notes
 
