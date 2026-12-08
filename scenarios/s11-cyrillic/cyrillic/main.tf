@@ -6,7 +6,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
   keys = toset(flatten([
     for a in range(3) : [for b in range(1000) : format("сервер-продакшн-кластер-%d%03d", a, b)]
   ]))
