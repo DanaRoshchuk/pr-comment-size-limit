@@ -6,7 +6,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
   value = local.stage == "base" ? ["base"] : [for i in range(60) : format("%01000d", i)]
 }
 
@@ -29,3 +29,5 @@ output "big_04" {
 output "big_05" {
   value = local.value
 }
+
+# New commit so the PR comment holds only this run.
