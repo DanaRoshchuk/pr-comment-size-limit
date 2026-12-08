@@ -4,7 +4,7 @@
 # The model doesn't end its text like this on demand, so the summary is stored on the testenv
 # by a script before `/scalr ai-explain` re-renders the comment.
 terraform {
-  required_version = ">= 1.5.0"
+  required_version = ">= 1.4.0"
 }
 
 locals {
