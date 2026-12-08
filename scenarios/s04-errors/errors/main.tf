@@ -21,3 +21,5 @@ data "scalr_role" "missing" {
   count = local.stage == "base" ? 0 : 20
   name  = "s41352-missing-role-${count.index}"
 }
+
+# Touched by the s09 PR to trigger this workspace for the "…and N more workspaces" check.

@@ -15,3 +15,5 @@ locals {
 resource "terraform_data" "keys" {
   for_each = local.stage == "base" ? toset([]) : local.keys
 }
+
+# Touched by the s09 PR to trigger this workspace for the "…and N more workspaces" check.

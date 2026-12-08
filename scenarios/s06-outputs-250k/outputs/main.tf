@@ -29,3 +29,5 @@ output "big_04" {
 output "big_05" {
   value = local.value
 }
+
+# Touched by the s09 PR to trigger this workspace for the "…and N more workspaces" check.
