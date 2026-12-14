@@ -5,7 +5,7 @@ terraform {
 }
 
 locals {
-  stage = "base"
+  stage = "pr"
 }
 
 resource "terraform_data" "pr_comment_size_limit_huge_plan_resource_with_long_name_pad0" {
